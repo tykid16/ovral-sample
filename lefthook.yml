@@ -1,0 +1,12 @@
+pre-commit:
+  parallel: true
+  commands:
+    type-check:
+      glob: "*.{ts,tsx}"
+      run: bun x tsc --noEmit
+    format:
+      glob: "*.{ts,tsx}"
+      run: bun x biome format
+    lint:
+      glob: "*.{ts,tsx}"
+      run: bun x biome lint

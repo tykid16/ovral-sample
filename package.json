@@ -1,0 +1,25 @@
+{
+  "name": "orval",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run index.ts",
+    "format": "biome format",
+    "lint": "biome lint"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "orval": "^7.16.1",
+    "biome": "^0.3.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "axios": "^1.13.2",
+    "lefthook": "^2.0.4",
+    "msw": "^2.12.3"
+  }
+}
